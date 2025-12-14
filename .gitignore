@@ -1,0 +1,14 @@
+# ===== Maven =====
+target/
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ===== Logs =====
+*.log
+
+# ===== OS мусор =====
+.DS_Store
